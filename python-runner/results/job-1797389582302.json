@@ -1,0 +1,26 @@
+{
+  "length": 92,
+  "gc": 58.7,
+  "at": 41.3,
+  "ambiguous": 0,
+  "rna": "AUGGUGCAUCUGACUCCUGAGGAGAAGUCUGCCGUUACUGCCCUGUGGGGCAAGGUGAACGUGGAUGAAGUUGGUGGUGAGGCCCUGGGCAG",
+  "complement": "TACCACGTAGACTGAGGACTCCTCTTCAGACGGCAATGACGGGACACCCCGTTCCACTTGCACCTACTTCAACCACCACTCCGGGACCCGTC",
+  "reverse_complement": "CTGCCCAGGGCCTCACCACCAACTTCATCCACGTTCACCTTGCCCCACAGGGCAGTAACGGCAGACTTCTCCTCAGGAGTCAGATGCACCAT",
+  "best_orf": null,
+  "protein": "",
+  "primers": {
+    "fwd": "N/A",
+    "rev": "N/A",
+    "fwd_tm": 0,
+    "rev_tm": 0
+  },
+  "restriction_sites": [
+    {
+      "name": "HaeIII",
+      "site": "GGCC",
+      "positions": [
+        81
+      ]
+    }
+  ]
+}
